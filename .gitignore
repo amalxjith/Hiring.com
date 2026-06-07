@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+
+# env files
+.env
+
+# logs
+npm-debug.log*
+
+# build files
+dist
+build
+
+# OS files
+.DS_Store
+Thumbs.db
